@@ -1,6 +1,8 @@
-# Black Corridor
+# Bat Tracker
 
 A prototype decision-support tool for **bat-aware adaptive highway lighting**. It stacks three national datasets on one 10 km (6 mi) grid, bats (USGS NABat and GBIF), light pollution (VIIRS night lights from the Earth Observation Group and NASA), and traffic (FHWA HPMS 2024), and runs a transparent two-layer model that predicts nightly bat activity, decides when highway lights can safely dim, and projects the energy, cost and CO₂ a utility would save.
+
+The app finds **Black Corridors**: stretches of highway where lights can dim while bats are flying and traffic is light.
 
 Student project. Nothing here connects to a real power grid; `/api/schedule` demonstrates the feed a lighting controller would consume.
 

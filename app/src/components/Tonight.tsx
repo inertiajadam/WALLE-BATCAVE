@@ -98,7 +98,7 @@ export default function Tonight() {
           </ul>
         </div>
       </div>
-      <p className="mt-4 text-xs text-muted">Prototype. Schedules come from the Black Corridor model, not from any utility. Details in <Link className="text-accent-2" href="/methodology">Methodology</Link>.</p>
+      <p className="mt-4 text-xs text-muted">Prototype. Schedules come from the Bat Tracker model, not from any utility. Details in <Link className="text-accent-2" href="/methodology">Methodology</Link>.</p>
     </div>
   );
 }

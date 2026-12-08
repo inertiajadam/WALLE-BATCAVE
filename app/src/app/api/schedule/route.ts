@@ -39,6 +39,6 @@ export async function GET(req: Request) {
   return NextResponse.json({
     corridor: id, name: c.name, timezone: c.tz, date: date.toISOString().slice(0, 10), sunset: nw.sunset.toISOString(), sunrise: nw.sunrise.toISOString(), hours_are_local: true,
     conditions: { tempC, moonIllumination: moon }, policy: DEFAULT_POLICY, segments: setpoints.length, estimated_night_kwh_saved: Math.round(energy.kWhSaved), setpoints,
-    disclaimer: "Prototype output for demonstration. Not connected to any utility control system.",
+    disclaimer: "Bat Tracker prototype output for demonstration. Not connected to any utility control system.",
   });
 }

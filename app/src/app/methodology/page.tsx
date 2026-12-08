@@ -25,10 +25,10 @@ export default function Methodology() {
   return (
     <div className="prose-dark mx-auto max-w-3xl px-4 py-8">
       <h1 className="text-2xl font-semibold">Methodology</h1>
-      <p>Black Corridor is a student prototype of a decision-support tool for bat-aware adaptive highway lighting. It is built entirely from nationally recognized open data and a transparent two-layer model whose every term can be inspected and changed in the interface. It does not connect to any power grid.</p>
+      <p>Bat Tracker is a student prototype of a decision-support tool for bat-aware adaptive highway lighting. It is built entirely from nationally recognized open data and a transparent two-layer model whose every term can be inspected and changed in the interface. It does not connect to any power grid.</p>
 
       <h2>The idea</h2>
-      <p>Green corridors give wildlife safe passage across human landscapes. A Black Corridor does the same with darkness: along stretches of highway where bats are active and light pollution is high, lights are dimmed during the hours when bats are flying and traffic is light. Utilities save energy, bats keep their commuting routes, and the public knows in advance when and why their lights are dimmer.</p>
+      <p>Green corridors give wildlife safe passage across human landscapes. A <b>Black Corridor</b>, the thing Bat Tracker looks for, does the same with darkness: along stretches of highway where bats are active and light pollution is high, lights are dimmed during the hours when bats are flying and traffic is light. Utilities save energy, bats keep their commuting routes, and the public knows in advance when and why their lights are dimmer.</p>
 
       <h2>Layer 1: historical baseline (where and when)</h2>
       <p>For each 10 km (6 mi) grid cell <code>c</code>, species <code>s</code> and month <code>m</code>:</p>

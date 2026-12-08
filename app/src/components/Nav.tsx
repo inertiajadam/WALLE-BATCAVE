@@ -17,7 +17,7 @@ export default function Nav() {
       <div className="mx-auto flex max-w-[1500px] items-center gap-2 px-4 py-2">
         <Link href="/" className="mr-3 flex items-center gap-2">
           <span className="inline-block h-6 w-6 rounded-full bg-[radial-gradient(circle_at_35%_35%,#f5b342,#7a4a00_70%)] shadow-[0_0_18px_#f5b34288]" />
-          <span className="font-semibold tracking-tight">Black Corridor</span>
+          <span className="font-semibold tracking-tight">Bat Tracker</span>
           <span className="hidden text-xs text-muted sm:inline">bat-aware highway lighting</span>
         </Link>
         <nav className="ml-auto flex flex-wrap items-center gap-1">

@@ -1,5 +1,5 @@
 /**
- * The Black Corridor model.
+ * The Bat Tracker model.
  *
  * Layer 1 (historical baseline): where and when bats are present.
  *   baseline(cell, species, month) = spatial(cell, species) x seasonal(species, state, month)
