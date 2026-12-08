@@ -7,8 +7,11 @@ const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Black Corridor",
+  metadataBase: new URL("https://battracker.org"),
+  title: { default: "Black Corridor · battracker.org", template: "%s · Black Corridor" },
   description: "A prototype for bat-aware adaptive highway lighting: national bat activity, light pollution, and traffic data combined into a predictive dimming schedule and savings projection.",
+  alternates: { canonical: "/" },
+  openGraph: { title: "Black Corridor", description: "Bat-aware highway lighting: where bats fly, where lights are bright, and when they can safely dim.", url: "https://battracker.org", siteName: "Black Corridor", type: "website" },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
