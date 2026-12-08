@@ -68,9 +68,9 @@ The NABat grid and occupancy CSVs are fetched from USGS ScienceBase (see the scr
 
 ## Deploying to Vercel
 
-Live at **https://battracker.org** (Vercel project `black-corridor`, root directory `app`, framework Next.js, production branch `claude/loving-ride-p2b6xy`). No environment variables or API keys are required.
+Live at **https://www.battracker.org** (Vercel project `black-corridor`, root directory `app`, framework Next.js, production branch `claude/loving-ride-p2b6xy`). No environment variables or API keys are required.
 
-DNS at the registrar (GoDaddy): an `A` record for `@` pointing to `76.76.21.21` and a `CNAME` for `www` pointing to `cname.vercel-dns.com`. `www.battracker.org` redirects (308) to the apex.
+DNS is managed by Vercel (nameservers `ns1.vercel-dns.com` and `ns2.vercel-dns.com` set at the registrar, GoDaddy). `battracker.org` redirects (308) to `www.battracker.org`.
 
 ## Data sources
 
